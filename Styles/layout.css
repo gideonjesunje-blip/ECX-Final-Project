@@ -1,0 +1,83 @@
+.spa-main {
+  width: 100%;
+  max-width: 420px;
+  padding: 1rem;
+}
+
+.interface {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.3);
+  position: relative;
+  /* display: none; */
+}
+
+.electric::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    #00eaff,
+    #cdd973,
+    #00eaff,
+    transparent
+  );
+  animation: electricFlow 5s linear infinite;
+  z-index: -1;
+}
+
+.electric::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 16px;
+  z-index: -1;
+}
+
+@keyframes electricFlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.myelectric::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    #00eaff,
+    #cdd973,
+    #00eaff,
+    transparent
+  );
+  animation: electricFlow 5s linear infinite;
+  z-index: -1;
+}
+
+.myelectric::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 16px;
+  z-index: -1;
+}
+
+@keyframes myelectricFlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,93 @@
+h1,
+h2 {
+  color: rgb(0, 234, 255);
+  /* color: #7cff00; */
+  text-align: center;
+}
+
+p {
+  /* color: rgba(255, 255, 255, 0.12); */
+  color: rgb(150, 150, 150);
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  margin: 1rem 0 2rem;
+}
+
+#startButton,
+#restartButton {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  background-color: #66a6ff;
+  color: white;
+  cursor: pointer;
+}
+
+.meta {
+  font-family: Sans-serif;
+  font-size: 14px;
+  color: #002d62;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+#progress {
+  /* color: rgb(220, 220, 220); */
+  color: #cdd973;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+#question {
+  color: #cdd973;
+  font-family: "Poppins", Sans-serif;
+  font-size: 1.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.myelectric {
+  /* color: white; */
+  position: relative;
+  border-radius: 18px;
+  padding: 2rem;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  overflow: hidden;
+}
+
+#choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.choice {
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgb(255, 255, 255, 0.12);
+  cursor: pointer;
+}
+
+.score {
+  font-size: 15px;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+#feedback {
+  color: #66a6ff;
+  font-family: "Poppins", Sans-serif;
+  font-size: 22px;
+  text-align: center;
+  margin-top: 1rem;
+}
